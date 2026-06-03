@@ -78,3 +78,10 @@ Arayüze hızlıca giriş yapabilmeniz için sistemde hazır 12 test kullanıcı
 | `mert_kaya` | Mezun | Boğaziçi Üniversitesi |
 | `zeynep_celik` | Öğrenci | Hacettepe Üniversitesi |
 | `admin` | Sistem Yöneticisi | (Admin Paneli İçin Şifre: `admin123`) |
+
+---
+
+## 👨‍💻 Geliştiriciler
+Bu proje aşağıdaki geliştiriciler tarafından hazırlanmıştır:
+* **Yusuf Gökali**
+* **İbrahim ARSLAN**
