@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --brand-accent: #14b8a6;
+  --brand-accent-dark: #0d9488;
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.15s ease;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+.dark body {
+  background: #0a0f1e;
+  color: #e2e8f0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Dark mode background overrides */
+.dark .bg-white { background-color: #1e293b !important; }
+.dark .bg-slate-50 { background-color: #0f172a !important; }
+.dark .bg-slate-100 { background-color: #1e293b !important; }
+.dark .border-slate-100 { border-color: #334155 !important; }
+.dark .border-slate-200 { border-color: #334155 !important; }
+.dark .text-slate-600 { color: #94a3b8 !important; }
+.dark .text-slate-500 { color: #64748b !important; }
+.dark .text-brand { color: #e2e8f0 !important; }
+
+/* Glassmorphism */
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark .glass {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 6px; }
+.dark ::-webkit-scrollbar-thumb { background: #334155; }
+
+/* Custom gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #14b8a6, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Material type badges */
+.badge-pdf { background: #fee2e2; color: #dc2626; }
+.badge-video { background: #fce7f3; color: #db2777; }
+.badge-code { background: #dbeafe; color: #2563eb; }
+.badge-link { background: #dcfce7; color: #16a34a; }
+.badge-text { background: #f3f4f6; color: #374151; }
+
+.dark .badge-pdf { background: rgba(220,38,38,0.15); color: #f87171; }
+.dark .badge-video { background: rgba(219,39,119,0.15); color: #f472b6; }
+.dark .badge-code { background: rgba(37,99,235,0.15); color: #60a5fa; }
+.dark .badge-link { background: rgba(22,163,74,0.15); color: #4ade80; }
+.dark .badge-text { background: rgba(55,65,81,0.3); color: #d1d5db; }
